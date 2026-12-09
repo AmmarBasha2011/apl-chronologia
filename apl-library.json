@@ -1,20 +1,20 @@
 {
-  "name": "chronologia",
-  "package": "chronologia",
-  "version": "1.0.0",
-  "title": "مكتبة chronologia — مكتبة chronologia للغة APL للغة APL",
-  "description": "مكتبة chronologia للغة APL. كلمات عربية للغة APL تلف حزمة chronologia.",
-  "entry": "chronologia_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "chronologia"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "chronologia"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-chronologia"
+ "name": "chronologia",
+ "package": "chronologia",
+ "version": "1.0.0",
+ "title": "مكتبة chronologia للغة APL",
+ "description": "مكتبة chronologia للغة APL. كلمات عربية للغة APL تلف حزمة chronologia.",
+ "entry": "chronologia_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "chronologia"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "chronologia"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-chronologia"
 }
