@@ -3,7 +3,7 @@
  "package": "chronologia",
  "version": "1.0.0",
  "title": "مكتبة chronologia للغة APL",
- "description": "مكتبة chronologia للغة APL. كلمات عربية للغة APL تلف حزمة chronologia.",
+ "description": "تواريخ وتقاويم غير محدودة المدى بأسماء عربية: التحويل بين التقاويم وإلى JSON.",
  "entry": "chronologia_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
